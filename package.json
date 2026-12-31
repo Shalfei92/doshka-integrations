@@ -1,0 +1,9 @@
+{
+  "name": "doshka-integrations",
+  "private": true,
+  "description": "MCP server and n8n nodes for the Doshka online whiteboard",
+  "license": "MIT",
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": { "test": "node --test test/*.test.mjs" }
+}

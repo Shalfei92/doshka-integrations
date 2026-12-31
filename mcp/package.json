@@ -1,0 +1,16 @@
+{
+  "name": "doshka-mcp",
+  "version": "1.0.2",
+  "mcpName": "io.github.Shalfei92/doshka",
+  "description": "MCP server for the Doshka online whiteboard: AI assistants create boards, add sticky notes and draw diagrams with your API key.",
+  "type": "module",
+  "bin": { "doshka-mcp": "doshka-mcp.mjs" },
+  "files": ["doshka-mcp.mjs", "README.md", "LICENSE"],
+  "engines": { "node": ">=18" },
+  "keywords": ["mcp", "model-context-protocol", "whiteboard", "doshka", "claude", "diagram", "sticky-notes"],
+  "homepage": "https://doshka-online.ru/en/developers",
+  "repository": { "type": "git", "url": "git+https://github.com/Shalfei92/doshka-integrations.git", "directory": "mcp" },
+  "bugs": "https://github.com/Shalfei92/doshka-integrations/issues",
+  "author": "Mikhail Voloshin",
+  "license": "MIT"
+}

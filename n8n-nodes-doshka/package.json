@@ -1,0 +1,20 @@
+{
+  "name": "n8n-nodes-doshka",
+  "version": "1.0.2",
+  "description": "n8n nodes for the Doshka online whiteboard: add sticky notes, draw diagrams, and trigger workflows on new notes and comments.",
+  "keywords": ["n8n-community-node-package", "n8n", "doshka", "whiteboard", "sticky-notes", "diagram"],
+  "license": "MIT",
+  "homepage": "https://doshka-online.ru/en/developers",
+  "repository": { "type": "git", "url": "git+https://github.com/Shalfei92/doshka-integrations.git", "directory": "n8n-nodes-doshka" },
+  "bugs": "https://github.com/Shalfei92/doshka-integrations/issues",
+  "author": "Mikhail Voloshin",
+  "main": "index.js",
+  "files": ["credentials", "nodes", "index.js", "README.md", "LICENSE"],
+  "engines": { "node": ">=18" },
+  "n8n": {
+    "n8nNodesApiVersion": 1,
+    "credentials": ["credentials/DoshkaApi.credentials.js"],
+    "nodes": ["nodes/Doshka/Doshka.node.js", "nodes/DoshkaTrigger/DoshkaTrigger.node.js"]
+  },
+  "peerDependencies": { "n8n-workflow": "*" }
+}

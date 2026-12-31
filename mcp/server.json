@@ -1,0 +1,36 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.Shalfei92/doshka",
+  "title": "Doshka whiteboard",
+  "description": "Create online whiteboards, add sticky notes and draw connected diagrams with your Doshka API key.",
+  "repository": {
+    "url": "https://github.com/Shalfei92/doshka-integrations",
+    "source": "github",
+    "subfolder": "mcp"
+  },
+  "websiteUrl": "https://doshka-online.ru/en/developers",
+  "version": "1.0.2",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "doshka-mcp",
+      "version": "1.0.2",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "DOSHKA_API_KEY",
+          "description": "API key (dk_...): Doshka home page, API keys, Create key",
+          "isRequired": true,
+          "isSecret": true
+        },
+        {
+          "name": "DOSHKA_URL",
+          "description": "Site address, only if your organisation runs Doshka at another address",
+          "default": "https://doshka-online.ru"
+        }
+      ]
+    }
+  ]
+}

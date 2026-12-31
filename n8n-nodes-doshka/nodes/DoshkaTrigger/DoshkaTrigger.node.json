@@ -1,0 +1,10 @@
+{
+  "node": "n8n-nodes-doshka.doshkaTrigger",
+  "nodeVersion": "1.0",
+  "codexVersion": "1.0",
+  "categories": ["Productivity", "Miscellaneous"],
+  "resources": {
+    "credentialDocumentation": [{ "url": "https://doshka-online.ru/en/developers" }],
+    "primaryDocumentation": [{ "url": "https://doshka-online.ru/en/developers" }]
+  }
+}
